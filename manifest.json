@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Tab Sleeper",
+  "version": "1.0",
+  "description": "Automatically discards inactive tabs to save RAM, with an on/off toggle.",
+  "permissions": ["idle", "tabs", "storage"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
